@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>⟷ UE Blueprints ⟷</title>
+<title>⟷ Unreal Engine ⟷</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="guide.css?v=49">
 <link rel="stylesheet" href="../site-shell.css?v=7">
@@ -17,11 +17,103 @@
     <br>
 
   <header class="masthead">
-    <div class="section-heading"><pre class="section-ornament guide-title-ornament" aria-hidden="true"></pre><h1>UE Blueprints</h1></div>
+    <div class="section-heading"><pre class="section-ornament guide-title-ornament" aria-hidden="true"></pre><h1>Unreal Engine</h1></div>
   </header>
+
+  <nav class="page-toc">
+    <a href="#rig">Rig your character</a>
+    <a href="#project">Create an Unreal project</a>
+    <a href="#import">Import your character</a>
+    <a href="#replace">Replace the default character</a>
+    <a href="#blueprints">Understanding Blueprints</a>
+    <a href="#documentation">Documentation</a>
+  </nav>
+
+  <section class="section" id="rig">
+    <h2>Rig your character</h2>
+    <ol class="steps">
+      <li>Open <a href="https://cosindra.ai/rigmaster" target="_blank" rel="noopener">RigMaster</a>.</li>
+      <li>Upload your character model.</li>
+      <li>Rig your character using the UE5 Manny skeleton.</li>
+      <li>Export as FBX.</li>
+    </ol>
+    <p class="body-text">Using the Unreal-compatible skeleton allows us to reuse the existing third-person animations without retargeting.</p>
+  </section>
+
+  <section class="section" id="project">
+    <h2>Create an Unreal project</h2>
+    <ol class="steps">
+      <li>Open Unreal Engine.</li>
+      <li>Select <strong>Games &rarr; Third Person</strong>.</li>
+      <li>Select <strong>Blueprint</strong> instead of C++.</li>
+      <li>Create the project.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="import">
+    <h2>Import your character</h2>
+    <p class="section-intro">Drag your FBX into the Content Browser and use the following import settings:</p>
+    <div class="ref-groups">
+      <div class="ref-group">
+        <dl>
+          <div class="ref-row"><dt>Import Skeletal Mesh:</dt><dd>Enabled</dd></div>
+          <div class="ref-row"><dt>Skeleton:</dt><dd><code class="inline">SK_Mannequin</code></dd></div>
+          <div class="ref-row"><dt>Import Animations:</dt><dd>Disabled</dd></div>
+          <div class="ref-row"><dt>Update Skeleton Reference Pose:</dt><dd>Disabled</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="replace">
+    <h2>Replace the default character</h2>
+    <p class="section-intro">Open <code class="inline">BP_ThirdPersonCharacter</code> and select <strong>Mesh</strong> in the Components panel.</p>
+    <div class="ref-groups">
+      <div class="ref-group">
+        <dl>
+          <div class="ref-row"><dt>Skeletal Mesh:</dt><dd>Select your imported character.</dd></div>
+          <div class="ref-row"><dt>Animation Mode:</dt><dd>Use Animation Blueprint.</dd></div>
+          <div class="ref-row"><dt>Anim Class:</dt><dd><code class="inline">ABP_Manny</code></dd></div>
+        </dl>
+      </div>
+    </div>
+    <ol class="steps">
+      <li>Adjust the mesh position, rotation, scale and capsule size if necessary.</li>
+      <li>Compile, save and press <strong>Play</strong>.</li>
+    </ol>
+    <p class="body-text">Your character now uses the template's existing movement controls, camera system and animations.</p>
+  </section>
+
+  <section class="section" id="blueprints">
+    <h2>Understanding Blueprints</h2>
+    <p class="section-intro">Blueprints are Unreal Engine's node-based visual programming system.</p>
+    <p class="body-text">Open the Event Graph inside <code class="inline">BP_ThirdPersonCharacter</code> to explore the existing character logic.</p>
+    <div class="ref-groups">
+      <div class="ref-group">
+        <dl>
+          <div class="ref-row"><dt>Events:</dt><dd>Trigger the execution of code.</dd></div>
+          <div class="ref-row"><dt>Variables:</dt><dd>Store information.</dd></div>
+          <div class="ref-row"><dt>Functions:</dt><dd>Perform specific operations.</dd></div>
+          <div class="ref-row"><dt>Branches:</dt><dd>Execute different logic depending on a condition.</dd></div>
+          <div class="ref-row"><dt>Execution Pins (white):</dt><dd>Determine the order of operations.</dd></div>
+          <div class="ref-row"><dt>Data Pins (colored):</dt><dd>Transfer values between nodes.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="body-text">The Character Blueprint controls movement, input and behavior, while the Animation Blueprint controls the character's animations.</p>
+  </section>
+
+  <section class="section" id="documentation">
+    <h2>Documentation</h2>
+    <ul class="steps">
+      <li><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/third-person-template-in-unreal-engine" target="_blank" rel="noopener">Third Person Template</a></li>
+      <li><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprints-visual-scripting-in-unreal-engine" target="_blank" rel="noopener">Blueprint Visual Scripting</a></li>
+    </ul>
+  </section>
+
 </main>
-<script src="../navigation.js?v=16"></script>
-<script src="../last-updated.js?v=13"></script>
+<script src="../navigation.js?v=20"></script>
+<script src="../last-updated.js?v=14"></script>
 <script src="../cursor-sparkle.js?v=20260827"></script>
 </body>
 </html>

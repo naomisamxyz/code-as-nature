@@ -16,13 +16,12 @@
     ["databases.html", "⌗ Databases ⌗"],
     ["multiplayer-sketch.html", "⠿ Networked Systems ⠿"],
     ["web-ar-characters.html", "༶ Web AR ༶"],
-    ["unreal-engine-blueprints.html", "⟷ UE Blueprints ⟷"],
+    ["unreal-engine-blueprints.html", "⟷ Unreal Engine ⟷"],
     ["unreal-interconnected.html", "◇ UE Interconnected ◇"],
     ["autonomous-artworks-exhibition-systems.html", "✣ Autonomous Artworks ✣"]
   ];
 
   var disabledGuides = new Set([
-    "unreal-engine-blueprints.html",
     "unreal-interconnected.html",
     "autonomous-artworks-exhibition-systems.html"
   ]);

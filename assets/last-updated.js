@@ -2,8 +2,8 @@
   "use strict";
 
   const updated = {
-    datetime: "2026-11-17",
-    label: "November 17, 2026",
+    datetime: "2026-11-24",
+    label: "November 24, 2026",
     by: "Naomi Sam"
   };
 
