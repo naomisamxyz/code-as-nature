@@ -1,5 +1,5 @@
 window.CANVAS_DATA = {
-  "version": 75,
+  "version": 80,
   "lastUpdated": {
     "datetime": "2026-11-24",
     "label": "November 24, 2026",
@@ -684,8 +684,8 @@ window.CANVAS_DATA = {
       "x": 5030.342269475911,
       "y": 6046.366043140979,
       "width": 650,
-      "height": 139,
-      "title": "Week 12 ✧ Transcoding and Transmediality",
+      "height": 118,
+      "title": "Week 12 ✧ Simulated Worlds II",
       "groupId": "group-1792531256621",
       "date": "Wednesday, December 2"
     },
@@ -696,13 +696,10 @@ window.CANVAS_DATA = {
       "x": 5138.072823443329,
       "y": 6100.484628643836,
       "width": 650,
-      "height": 272,
+      "height": 134,
       "description": "",
       "items": [
-        "“Xeno Computer 0.1: Labor” - Tega Brain (2025)",
-        "“Poetics of Encryption: Art and the Technocene” - Nadim Samman (2024)",
-        "<a href=\"assets/guides/unreal-interconnected.html\">◇ UE Interconnected ◇</a>",
-        "<a href=\"assets/guides/autonomous-artworks-exhibition-systems.html\">✣ Autonomous Artworks ✣</a>"
+        "Unreal Engine continued"
       ],
       "groupId": "group-1792531256621"
     },
@@ -713,8 +710,8 @@ window.CANVAS_DATA = {
       "x": 6699.666328881775,
       "y": 4800.482232524332,
       "width": 650,
-      "height": 118,
-      "title": "Week 13 ✧ Presentation",
+      "height": 139,
+      "title": "Week 13 ✧ Transcoding and Transmediality",
       "groupId": "group-1792531250657",
       "date": "Wednesday, December 9"
     },
@@ -725,9 +722,11 @@ window.CANVAS_DATA = {
       "x": 6770.9057336114365,
       "y": 4862.356974276187,
       "width": 650,
-      "height": 171,
+      "height": 272,
       "description": "",
       "items": [
+        "“Xeno Computer 0.1: Labor” - Tega Brain (2025)",
+        "“Poetics of Encryption: Art and the Technocene” - Nadim Samman (2024)",
         "Presentation of websites and individual sketches",
         "Setup for IM class show"
       ],
@@ -1980,7 +1979,7 @@ window.CANVAS_DATA = {
       "x": 2675.64518954463,
       "y": 6256.0078165100285,
       "width": 100,
-      "height": 117.22158380990382,
+      "height": 135,
       "previewHeight": 135,
       "title": "Blueprints Visual Scripting",
       "meta": "Unreal Engine Documentation",
@@ -1997,7 +1996,7 @@ window.CANVAS_DATA = {
       "x": 2806.1702526187096,
       "y": 6366.799652998708,
       "width": 100,
-      "height": 120.17323039402156,
+      "height": 135,
       "previewHeight": 135,
       "title": "Third Person Template",
       "meta": "Unreal Engine Documentation",
@@ -2014,7 +2013,7 @@ window.CANVAS_DATA = {
       "x": 2944.6181565238426,
       "y": 6517.735710676333,
       "width": 100,
-      "height": 143.90976910066502,
+      "height": 135,
       "previewHeight": 135,
       "title": "Cosindra RigMaster",
       "meta": "UE5 Auto-Rigger",
@@ -2070,6 +2069,38 @@ window.CANVAS_DATA = {
       "url": "https://ananfries.net/works/posthuman-wombs/",
       "image": "assets/thumbnails/week11-posthuman-wombs.jpg",
       "alt": "Posthuman Wombs — Anan Fries"
+    },
+    {
+      "id": "week12-intro-to-materials",
+      "type": "media",
+      "mediaKind": "link",
+      "week": 12,
+      "x": 5169.933625485603,
+      "y": 6262.888455496357,
+      "width": 240,
+      "height": 135,
+      "previewHeight": 135,
+      "title": "Introduction to Materials",
+      "meta": "Epic Developer Community · Unreal Engine course",
+      "url": "https://dev.epicgames.com/community/learning/courses/VRo/unreal-engine-introduction-to-materials/39bd/unreal-engine-introduction",
+      "image": "assets/thumbnails/week12-intro-to-materials.jpg",
+      "alt": "Introduction to Materials — Epic Developer Community"
+    },
+    {
+      "id": "week12-intro-to-mesh-terrain",
+      "type": "media",
+      "mediaKind": "link",
+      "week": 12,
+      "x": 5434.632401723043,
+      "y": 6287.555777067287,
+      "width": 240,
+      "height": 135,
+      "previewHeight": 135,
+      "title": "Introduction to Mesh Terrain",
+      "meta": "Epic Developer Community · Knowledge Base",
+      "url": "https://dev.epicgames.com/community/learning/knowledge-base/nK7J/unreal-engine-introduction-to-mesh-terrain",
+      "image": "assets/thumbnails/week12-intro-to-mesh-terrain.svg",
+      "alt": "Introduction to Mesh Terrain — Epic Developer Community"
     }
   ],
   "connections": [
